@@ -12,8 +12,8 @@
 - Painter
 
 ## Guides
-- [How to Choose Woodbury Painters for Your Home](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/woodbury-painters/): Woodbury painters for interior and exterior projects in Woodbury, with a free estimate from Top-Tier Professional Painting.
 - [Painters Near Me in Woodbury MN](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/painters-near-me-woodbury-mn/): If you're searching for painters near me in woodbury mn, compare the work included, the preparation plan, and how clearly each provider explains the estimate.
+- [How to Choose Woodbury Painters for Your Home](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/woodbury-painters/): Woodbury painters for interior and exterior projects in Woodbury, with a free estimate from Top-Tier Professional Painting.
 - [Interior Painters Near Me in Woodbury MN](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/interior-painters-near-me-woodbury-mn/): If you are asking "interior painters near me in woodbury mn," start by comparing local painters on the surfaces they will paint, the prep they include, and ho
 - [Exterior Painters Near Me in Woodbury MN](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/exterior-painters-near-me-woodbury-mn/): If you are searching for exterior painters near me in woodbury mn, start by comparing the inspection, preparation plan, and written scope, not just the paint
 - [House Painters Near Me in Woodbury MN](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/house-painters-near-me-woodbury-mn/): If you are searching for house painters near me in woodbury mn, compare local providers by how clearly they explain the work, preparation, and final scope.
@@ -38,6 +38,7 @@
 - [Painter Woodbury Homeowners Can Talk With](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/painter-woodbury/): Find a Painter Woodbury homeowners can consult about project scope, preparation, and interior or exterior painting in Woodbury, Minnesota.
 
 ## Newsroom
+- [Woodbury Property Owners Get a New Starting Point for Painting Projects](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/news/2026-12-10-woodbury-property-owners-get-a-new-starting-point/): Top-Tier Professional Painting has released a local painting guide in article, video, podcast and audio formats for Woodbury property owners. (2026-12-10)
 - [Woodbury Painting Guide Now Available in Four Formats](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/news/2026-11-17-woodbury-painting-guide-now-available-in-four/): Top-Tier Professional Painting has shared a guide to top rated painters in Woodbury as a website article, YouTube video, podcast and SoundCloud audio. (2026-11-17)
 - [Top-Tier Professional Painting Publishes Guide to Top Rated Painters Woodbury](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/news/2026-11-14-top-tier-professional-painting-publishes-guide-to/): Top-Tier Professional Painting has published a guide to help Woodbury readers research painters for residential, commercial, interior and exterior projects. (2026-11-14)
 - [Top-Tier Professional Painting Shares Guide for Local Painter Searches](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/news/2026-11-10-top-tier-professional-painting-shares-guide-for/): The Woodbury painting company published a guide to painters near me, with related video, podcast, audio and website content. (2026-11-10)
@@ -53,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/top-tier-professional-painting-woodbury/news/rss.xml)
-- [Main resource site](https://top-tier-woodbury-painting.localwebsites.chatgpt.site/affordable-painters-woodbury)
+- [Main resource site](https://top-tier-woodbury-painting.localwebsites.chatgpt.site)
